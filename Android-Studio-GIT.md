@@ -29,7 +29,7 @@
  Once your tests have been tested and approved by the lead programmer and captain,
  you can merge the branch back into the master code.
 
-1. Switch to the Master branch, (see "CHANGING BETWEEN BRANCHES").
+1. Switch to the Master branch, (see "Changing Between Branches").
 2. Go to the bottom right corner of the screen and click on "Git: master".
 3. Click on the branch the you want to merge.
 4. Click on "Merge into Current".
