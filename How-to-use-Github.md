@@ -1,0 +1,11 @@
+# This year, we have implemented GitHub to our code to allow us to be more organized with keeping track of everything that we need to do.
+## This is a description of the different parts of GitHub that you need to be familiar with.
+***
+### Issues
+Issues are the way that the programmers can communicate with each other. When yo create an issue, you can call it anything you want, as long as it is relevant to your issue, you can put it in a milestone, and you can put it in a project. You will also label it appropriately as a bug, a piece of documentation, a duplicate request, an enhancement, and essential feature, whether you need help, if something is wrong, if you have a question, or if it is something that does not need fixed.
+***
+### Milestones
+Milestones are a more streamlined look of what issues you need to solve in different parts of the code. when you create an issue, you can add it to a milestone. An example of a milestone that we have is "Basic TelyOp Code". This milestone has a due date of October 12, 2019. It is also connected to our TelyOp Project. It allows us to look carefully at what we need to do to make our basic code work, and allows us to have a goal for when we need to finish that.
+***
+### Projects
+If you look at the top of page, you will see that there is a projects page with a five next to it. Projects are the main way of keeping track of everything. In each one you will see five panels: "To do", "In progress", "Review in progress", "Reviewer approved", and "Done". The "To do" panel is where all new issues will be routed to. The "In progress" panel is where issues will go when they are reopened, and where pull requests will go when they are opened or reopened. The "Review in progress" panel is where pull requests will go when they are being reviewed by a reviewer. The "reviewer approved" panel is where pull requests go when they have been approved by the reviewer. The "Done" panel is where issues will go when they are closed, and where pull requests will go when they are merged, or closed with unmerged commits.
