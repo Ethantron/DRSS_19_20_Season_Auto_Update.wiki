@@ -1,5 +1,3 @@
-# Code overview
-
 The plan for our autonomous this year is to have one program, that, through the Vuforia code and dip switches, can determine where it is on the field and decide what course of action to take and run the appropriate code.
 
 ## Dip switch function
