@@ -5,4 +5,5 @@ Helpful Information
   <li>[[How to use GitHub | How to use GitHub]]</li>
 </li>
 
-***
+
+---
