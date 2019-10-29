@@ -13,7 +13,9 @@
 ### Robot Information
 
 <ul>
-   <li>[[Code overview | Code overview]]</li>
+   <li>[[Code Overview | Code overview]]</li>
+   <li>[[TelyOp Overview | TelyOp Overview]]</li>
+   <li>[[Autonomous Overview | Autonomous Overview]]</li>
 </ul>
 
 
