@@ -1,4 +1,4 @@
-### <center> [[Home | Home]] </center>
+### [[Home | Home]]
 
 ***
 
